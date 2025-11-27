@@ -80,20 +80,19 @@ WSGI_APPLICATION = 'myproject.wsgi.application'
 # https://docs.djangoproject.com/en/5.0/ref/settings/#databases
 
 DATABASES = {
-    # 'default': {
-    #     'ENGINE': 'django.db.backends.sqlite3',
-    #     'NAME': BASE_DIR / 'db.sqlite3',
-    # }
-
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        "NAME": "shushank_dost_hai",
-        "USER": "shushank_dost_hai_user",
-        "PASSWORD": "EQ5Zk98LvFbqoJGqjH9TxwGpSbLCUikH",
-        "HOST": "dpg-d4k9sqqdbo4c73crhmcg-a",
-        "PORT": "5432",
+        'NAME': 'shushank_dost_hai',
+        'USER': 'shushank_dost_hai_user',
+        'PASSWORD': 'EQ5Zk98LvFbqoJGqjH9TxwGpSbLCUikH',
+        'HOST': 'dpg-d4k9sqqdbo4c73crhmcg-a.oregon-postgres.render.com',
+        'PORT': '5432',
+        'OPTIONS': {
+            'sslmode': 'require'
+        }
     }
 }
+
 
 
 # Password validation
