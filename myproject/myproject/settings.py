@@ -85,12 +85,12 @@ DATABASES = {
     #     'NAME': BASE_DIR / 'db.sqlite3',
     # }
 
-     'default': {
+    'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        "NAME": "flipkart",
-        "USER": "postgres",
-        "PASSWORD": "root",
-        "HOST": "localhost",
+        "NAME": "shushank_dost_hai",
+        "USER": "shushank_dost_hai_user",
+        "PASSWORD": "EQ5Zk98LvFbqoJGqjH9TxwGpSbLCUikH",
+        "HOST": "dpg-d4k9sqqdbo4c73crhmcg-a",
         "PORT": "5432",
     }
 }
